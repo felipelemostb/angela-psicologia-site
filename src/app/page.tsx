@@ -4,6 +4,7 @@ import { ForWhom } from '@/sections/for-whom'
 import { About } from '@/sections/about'
 import { HowItWorks } from '@/sections/how-it-works'
 import { PauseInterior } from '@/sections/pause-interior'
+import { GuidesSection } from '@/sections/guides'
 import { Scheduling } from '@/sections/scheduling'
 import { Testimonials } from '@/sections/testimonials'
 import { SiteFooter } from '@/sections/site-footer'
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Hero />
       <WhyTherapy />
       <PauseInterior />
+      <GuidesSection />
       <ForWhom />
       <About />
       <HowItWorks />
